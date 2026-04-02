@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hackathon Problem Selection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="particles" aria-hidden="true"></div>
+
+  <button id="menuToggle" class="menu-toggle" aria-label="Open menu" aria-controls="mobileNav" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav id="mobileNav" class="mobile-nav" aria-hidden="true">
+    <button class="nav-link" data-target="home" type="button">Home</button>
+    <button class="nav-link" data-target="problem-statements" type="button">Problem Statements</button>
+    <button class="nav-link" data-target="choose-problem" type="button">Choose Problem Statement</button>
+    <button class="nav-link" data-target="contact" type="button">Contact</button>
+  </nav>
+
+  <main class="wrapper">
+    <section id="home" class="glass-card page-section active" aria-labelledby="home-title">
+      <div class="home-head">
+        <img class="club-logo" src="logo1.png" alt="Coders Club Logo" />
+        <div>
+          <h1 id="home-title">NLP HACK'26</h1>
+          <p class="subtitle">THINK.TRAIN.TRANSFORM</p>
+        </div>
+      </div>
+
+      <div class="about-block">
+        <h3 class="about-title">About the Hackathon</h3>
+        <p class="about-text">
+          <strong>NLP HACK’26</strong> is a 24-hour hackathon on Natural Language Processing and Artificial Intelligence organized by the Department of Computer Science and Information Technology at Kalasalingam Academy of Research and Education. The event is designed to bring together innovative and passionate students to develop intelligent solutions for real-world problems using advanced AI technologies. Participants will work in teams of three to design, build, and present impactful applications within a continuous 24-hour development cycle. The hackathon encourages the use of modern tools and techniques such as Large Language Models, sentiment analysis, text classification, chatbot development, speech processing, semantic search, and document intelligence. Scheduled for 7th and 8th March 2026 at the Admin Block Seminar Hall, the event offers one EE credit and provides a platform for experiential learning, collaboration, creativity, and technical excellence. With the theme “Think • Train • Transform,” NLP HACK’26 aims to inspire students to think innovatively, train intelligent systems, and transform ideas into meaningful AI-driven solutions.
+        </p>
+      </div>
+    </section>
+
+    <section id="problem-statements" class="glass-card page-section" aria-labelledby="problem-list-title">
+      <h2 id="problem-list-title">Problem Statements</h2>
+      <div id="problemList" class="problem-list"></div>
+    </section>
+
+    <section id="choose-problem" class="glass-card page-section" aria-labelledby="page-title">
+      <h2 id="page-title">Select a Problem Statement</h2>
+
+      <form id="selection-form" novalidate>
+        <div class="field">
+          <label for="teamName">Team Name:</label>
+          <input id="teamName" name="teamName" type="text" placeholder="Enter your team name" autocomplete="organization" required />
+        </div>
+
+        <div class="field">
+          <label for="problemSelect">Select Problem Statement:</label>
+          <div class="select-wrap">
+            <select id="problemSelect" name="problemSelect" required>
+              <option value="">-- Select --</option>
+            </select>
+          </div>
+        </div>
+
+        <button id="submitBtn" type="submit">
+          <span class="btn-text">Submit</span>
+          <span class="spinner" aria-hidden="true"></span>
+        </button>
+      </form>
+
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+
+      <div id="successAnim" class="success-anim" aria-hidden="true">
+        <svg viewBox="0 0 52 52">
+          <circle class="check-circle" cx="26" cy="26" r="25" fill="none" />
+          <path class="check-mark" fill="none" d="M14 27l7 7 17-17" />
+        </svg>
+      </div>
+    </section>
+
+    <section id="contact" class="glass-card page-section" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p class="contact-line">If you have any doubts, feel free to reach out.</p>
+      <p class="contact-line">Name: Ratheesh S</p>
+      <p class="contact-line">Student Coordinator, Department of CS &amp; IT, KARE</p>
+      <p class="contact-line">Phone: +91 7708095667</p>
+      <p class="contact-line">Email: ratheesh1703@gmail.com</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

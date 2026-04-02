@@ -1,0 +1,51 @@
+PS ID	Problem Statement	Description
+EDU-01	AI-powered Automatic Lecture Notes Generator	Generate structured lecture notes automatically from classroom audio or transcripts using NLP.
+EDU-02	Question Paper Difficulty Analyzer	Analyze question papers and classify difficulty levels using NLP-based complexity scoring.
+EDU-03	Student Feedback Sentiment Analyzer	Perform sentiment analysis on student feedback to evaluate teaching effectiveness.
+EDU-04	Smart Doubt Clustering System	Cluster similar student doubts automatically to reduce repetitive question handling.
+EDU-05	Plagiarism Detection with Semantic Similarity	Detect semantic-level plagiarism using transformer-based similarity models.
+EDU-06	Assignment Quality Scoring Tool	Automatically evaluate assignment answers using NLP-based scoring techniques.
+EDU-07	Auto-Generate Quiz from Textbook PDFs	Extract key concepts from PDFs and generate objective quizzes automatically.
+EDU-08	AI Attendance Excuse Validator	Detect genuine vs fake reasoning in attendance excuses using NLP classification.
+EDU-09	Academic Chatbot for Department FAQs	Build a chatbot to answer department-related queries automatically.
+EDU-10	Student Performance Risk Predictor	Predict students at academic risk based on textual feedback and activity logs.
+CAR-01	Resume Skill Gap Analyzer	Identify missing skills in resumes compared to job descriptions using NLP.
+CAR-02	Internship Recommendation Engine	Recommend internships based on resume content and interest text.
+CAR-03	Cover Letter Quality Evaluator	Evaluate grammar, tone, and effectiveness of cover letters automatically.
+CAR-04	LinkedIn Profile Optimizer	Suggest improvements to LinkedIn profiles using NLP analysis.
+CAR-05	Interview Answer Quality Scorer	Score interview responses based on relevance and clarity.
+CAR-06	Soft Skill Detection from Speech Transcript	Detect communication and leadership traits from speech transcripts.
+CAR-07	Job Description Bias Detector	Identify biased language in job descriptions using NLP bias detection models.
+CAR-08	Resume Keyword Optimization Tool	Suggest optimal keywords to improve resume ATS ranking.
+CAR-09	Career Path Recommendation System	Recommend career paths based on interest-based textual input.
+CAR-10	AI Mock HR Interview Chatbot	Simulate HR interviews using conversational AI.
+SOC-01	Fake News Headline Detector	Classify fake vs genuine news headlines using NLP classification.
+SOC-02	YouTube Comment Toxicity Analyzer	Detect toxic or abusive comments using sentiment and toxicity models.
+SOC-03	WhatsApp Forward Credibility Checker	Evaluate credibility of forwarded messages using NLP verification methods.
+SOC-04	Social Media Trend Summarizer	Summarize trending discussions into concise insights.
+SOC-05	Meme Text Intent Classifier	Classify intent such as humor or sarcasm in meme text.
+SOC-06	Influencer Content Authenticity Analyzer	Detect promotional vs genuine content using text pattern analysis.
+SOC-07	Political Bias Detector	Identify political leaning in articles or posts using NLP models.
+SOC-08	Emotion Detection in Tweets	Detect emotions such as anger, joy, or sadness from tweets.
+SOC-09	Automatic Caption Generator	Generate captions for social media posts using NLP text generation.
+SOC-10	News Article Summarizer	Generate short and bullet-point summaries from long articles.
+HEA-01	Mental Health Text Risk Detector	Detect mental health risk signals from user text input.
+HEA-02	Depression Signal Identifier	Identify depression-related linguistic patterns in text.
+HEA-03	Medical Prescription Simplifier	Convert complex prescriptions into simple language.
+HEA-04	Health FAQ Chatbot	Build a chatbot to answer common health-related questions.
+HEA-05	Symptom-to-Disease NLP Matcher	Match textual symptom descriptions to possible diseases.
+HEA-06	Stress Level Detection from Journal Entries	Analyze journal text to detect stress levels.
+HEA-07	AI Diet Plan Generator	Generate personalized diet plans based on user input text.
+HEA-08	Medication Reminder via NLP Chat Interface	Provide medication reminders through conversational NLP interface.
+HEA-09	Doctor-Patient Conversation Summarizer	Summarize consultation conversations automatically.
+HEA-10	Fake Health Claim Detector	Detect misleading or fake health claims using NLP models.
+BUS-01	Customer Review Sentiment Dashboard	Analyze and visualize customer sentiment trends.
+BUS-02	Complaint Categorization System	Automatically categorize customer complaints using text classification.
+BUS-03	Email Priority Classifier	Classify emails into high, medium, and low priority categories.
+BUS-04	Automated Meeting Minutes Generator	Convert meeting transcripts into structured minutes.
+BUS-05	Product Description Optimizer	Improve product descriptions using NLP-based optimization.
+BUS-06	Chatbot for E-commerce Support	Develop an NLP chatbot for automated customer support.
+BUS-07	Contract Clause Extractor	Extract key clauses from legal contracts using NLP.
+BUS-08	Spam Review Detector	Identify fake or spam product reviews.
+BUS-09	AI FAQ Auto-Creation Tool	Automatically generate FAQs from product documents.
+BUS-10	Business Report Simplifier	Simplify complex business reports into easy-to-understand summaries.
